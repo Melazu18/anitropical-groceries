@@ -1,12 +1,13 @@
-import { Link } from 'react-router-dom';
-import { useTranslation } from 'react-i18next';
-import { motion } from 'framer-motion';
-import { ArrowRight, Leaf, Flame, Star } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { Layout } from '@/components/layout/Layout';
-import { NewsletterSection } from '@/components/home/NewsletterSection';
-import { FeaturedProducts } from '@/components/home/FeaturedProducts';
-import heroImage from '@/assets/ingredients/hero-ingredients.svg';
+//Home Page
+import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { motion } from "framer-motion";
+import { ArrowRight, Leaf, Flame, Star } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Layout } from "@/components/layout/Layout";
+import { NewsletterSection } from "@/components/home/NewsletterSection";
+import { FeaturedProducts } from "@/components/home/FeaturedProducts";
+import heroImage from "@/assets/ingredients/hero-ingredients.svg";
 
 const Index = () => {
   const { t } = useTranslation();
@@ -14,18 +15,18 @@ const Index = () => {
   const features = [
     {
       icon: Leaf,
-      title: 'Fresh & Authentic',
-      description: 'Vegetables, tubers, spices and pantry staples',
+      title: "Fresh & Authentic",
+      description: "Vegetables, tubers, spices and pantry staples",
     },
     {
       icon: Flame,
-      title: 'African Pantry Staples',
-      description: 'Hard-to-find ingredients delivered to your door',
+      title: "African Pantry Staples",
+      description: "Hard-to-find ingredients delivered to your door",
     },
     {
       icon: Star,
-      title: 'Premium Quality',
-      description: 'Carefully sourced and packed for freshness',
+      title: "Premium Quality",
+      description: "Carefully sourced and packed for freshness",
     },
   ];
 
@@ -33,13 +34,13 @@ const Index = () => {
     <Layout>
       {/* Hero Section */}
       <section className="relative min-h-[90vh] flex items-center overflow-hidden">
-        <div 
+        <div
           className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: `url(${heroImage})` }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/70 to-transparent" />
         </div>
-        
+
         <div className="container-app relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -53,7 +54,7 @@ const Index = () => {
               transition={{ delay: 0.2, duration: 0.6 }}
               className="text-4xl md:text-6xl lg:text-7xl font-display font-bold leading-tight mb-4"
             >
-              {t('hero.title')}
+              {t("hero.title")}
             </motion.h1>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -61,7 +62,7 @@ const Index = () => {
               transition={{ delay: 0.4, duration: 0.6 }}
               className="text-xl md:text-2xl font-display text-background/90 mb-4"
             >
-              {t('hero.subtitle')}
+              {t("hero.subtitle")}
             </motion.p>
             <motion.p
               initial={{ opacity: 0, y: 20 }}
@@ -69,7 +70,7 @@ const Index = () => {
               transition={{ delay: 0.5, duration: 0.6 }}
               className="text-background/80 text-lg mb-8 max-w-lg"
             >
-              {t('hero.description')}
+              {t("hero.description")}
             </motion.p>
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -78,19 +79,24 @@ const Index = () => {
               className="flex flex-col sm:flex-row gap-4"
             >
               <Link to="/menu">
-                <Button size="lg" className="btn-accent text-lg px-8 py-6 group">
-                  {t('hero.orderNow')}
+                <Button
+                  size="lg"
+                  className="btn-accent text-lg px-8 py-6 group"
+                >
+                  {t("hero.orderNow")}
                   <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                 </Button>
               </Link>
               <Link to="/menu">
-                <Button 
-                  size="lg" 
-                  variant="outline" 
-                  className="text-lg px-8 py-6 border-background/30 text-background hover:bg-background/10"
-                >
-                  {t('hero.viewMenu')}
-                </Button>
+                <Link to="/menu">
+                  <Button
+                    size="lg"
+                    variant="outline"
+                    className="text-lg px-8 py-6 border-white text-white hover:bg-white hover:text-primary"
+                  >
+                    {t("hero.viewMenu")}
+                  </Button>
+                </Link>
               </Link>
             </motion.div>
           </motion.div>
