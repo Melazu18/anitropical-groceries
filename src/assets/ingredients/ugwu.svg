@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#0b1220"/>
+  <path d="M160 560c80-150 220-240 360-260 60 120 70 250 0 390-140 30-270-10-360-130z" fill="#16a34a" opacity="0.9"/>
+  <path d="M250 560c60-110 170-180 280-200 40 90 45 190 0 290-110 25-210-5-280-90z" fill="#22c55e" opacity="0.85"/>
+  <text x="60" y="720" fill="#ffffff" font-family="ui-sans-serif,system-ui" font-size="56" font-weight="700">Pumpkin Leaves (Ugwu)</text>
+  <text x="60" y="770" fill="#cbd5e1" font-family="ui-sans-serif,system-ui" font-size="26">Fresh leafy greens</text>
+</svg>

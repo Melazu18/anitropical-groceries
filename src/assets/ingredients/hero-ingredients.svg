@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g opacity="0.9">
+    <circle cx="1280" cy="220" r="170" fill="#16a34a" opacity="0.28"/>
+    <circle cx="1400" cy="680" r="210" fill="#f59e0b" opacity="0.22"/>
+    <circle cx="1080" cy="760" r="240" fill="#22c55e" opacity="0.18"/>
+    <circle cx="980" cy="260" r="140" fill="#ef4444" opacity="0.18"/>
+    <circle cx="1180" cy="480" r="170" fill="#a855f7" opacity="0.14"/>
+  </g>
+  <g font-family="ui-sans-serif, system-ui" fill="#e5e7eb" opacity="0.9">
+    <text x="1040" y="180" font-size="30">Spices</text>
+    <text x="1220" y="510" font-size="28">Dried fish</text>
+    <text x="960" y="780" font-size="30">Tubers</text>
+    <text x="1320" y="760" font-size="30">Leafy greens</text>
+  </g>
+</svg>

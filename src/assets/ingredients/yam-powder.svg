@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#0b1220"/>
+  <rect x="210" y="210" width="380" height="80" rx="40" fill="#64748b"/>
+  <path d="M230 290h340l-40 420H270z" fill="#cbd5e1"/>
+  <path d="M275 345h250l-30 315H305z" fill="#fde68a" opacity="0.9"/>
+  <rect x="285" y="430" width="230" height="110" rx="16" fill="#0f172a" opacity="0.7"/>
+  <text x="400" y="495" text-anchor="middle" fill="#fff" font-family="ui-sans-serif,system-ui" font-size="34" font-weight="700">ANI AFRIK</text>
+  <text x="400" y="528" text-anchor="middle" fill="#e2e8f0" font-family="ui-sans-serif,system-ui" font-size="22">Yam Powder</text>
+  <text x="60" y="720" fill="#ffffff" font-family="ui-sans-serif,system-ui" font-size="56" font-weight="700">Yam Powder</text>
+  <text x="60" y="770" fill="#cbd5e1" font-family="ui-sans-serif,system-ui" font-size="26">Pounded yam mix</text>
+</svg>

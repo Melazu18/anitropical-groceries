@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#0b1220"/>
+  <path d="M120 420c80-120 260-190 420-120 70 30 120 80 140 120-20 40-70 90-140 120-160 70-340 0-420-120z" fill="#94a3b8" opacity="0.85"/>
+  <circle cx="590" cy="410" r="18" fill="#0f172a"/>
+  <path d="M120 420l-60-60 10 70-10 70z" fill="#64748b"/>
+  <text x="60" y="720" fill="#ffffff" font-family="ui-sans-serif,system-ui" font-size="52" font-weight="700">Dried Catfish</text>
+  <text x="60" y="770" fill="#cbd5e1" font-family="ui-sans-serif,system-ui" font-size="26">Smoky, pantry staple</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#0b1220"/>
+  <ellipse cx="360" cy="420" rx="220" ry="150" fill="#a16207" opacity="0.85"/>
+  <ellipse cx="470" cy="380" rx="190" ry="130" fill="#b45309" opacity="0.85"/>
+  <path d="M220 440c120-60 280-60 420 10" stroke="#fef3c7" stroke-width="16" opacity="0.35" fill="none"/>
+  <text x="60" y="720" fill="#ffffff" font-family="ui-sans-serif,system-ui" font-size="56" font-weight="700">Yam Tubers</text>
+  <text x="60" y="770" fill="#cbd5e1" font-family="ui-sans-serif,system-ui" font-size="26">Fresh, hardy and filling</text>
+</svg>

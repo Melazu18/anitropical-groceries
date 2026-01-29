@@ -1,0 +1,209 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap");
+
+/* AniAfrik Design System - African-inspired warm palette */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* African-inspired warm palette */
+    --background: 35 30% 97%;
+    --foreground: 25 40% 12%;
+
+    --card: 35 25% 95%;
+    --card-foreground: 25 40% 12%;
+
+    --popover: 35 30% 97%;
+    --popover-foreground: 25 40% 12%;
+
+    /* Terracotta Primary */
+    --primary: 18 75% 45%;
+    --primary-foreground: 35 30% 97%;
+
+    /* Forest Green Secondary */
+    --secondary: 145 35% 25%;
+    --secondary-foreground: 35 30% 97%;
+
+    /* Warm Cream Muted */
+    --muted: 35 20% 90%;
+    --muted-foreground: 25 25% 40%;
+
+    /* Golden Amber Accent */
+    --accent: 38 85% 55%;
+    --accent-foreground: 25 40% 12%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 85%;
+    --input: 30 20% 85%;
+    --ring: 18 75% 45%;
+
+    --radius: 0.75rem;
+
+    /* Custom African palette */
+    --terracotta: 18 75% 45%;
+    --terracotta-light: 18 65% 60%;
+    --terracotta-dark: 18 80% 35%;
+
+    --forest: 145 35% 25%;
+    --forest-light: 145 30% 35%;
+
+    --amber: 38 85% 55%;
+    --amber-light: 38 80% 70%;
+
+    --earth: 25 40% 30%;
+    --sand: 35 30% 92%;
+    --cream: 40 40% 96%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(
+      135deg,
+      hsl(18 75% 45%) 0%,
+      hsl(38 85% 55%) 100%
+    );
+    --gradient-cta: linear-gradient(
+      135deg,
+      hsl(145 35% 25%) 0%,
+      hsl(145 30% 35%) 100%
+    );
+    --gradient-warm: linear-gradient(
+      180deg,
+      hsl(35 30% 97%) 0%,
+      hsl(35 25% 92%) 100%
+    );
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(25 40% 12% / 0.1);
+    --shadow-card: 0 8px 30px -8px hsl(25 40% 12% / 0.12);
+    --shadow-elevated: 0 20px 50px -15px hsl(25 40% 12% / 0.15);
+
+    --sidebar-background: 35 25% 95%;
+    --sidebar-foreground: 25 40% 12%;
+    --sidebar-primary: 18 75% 45%;
+    --sidebar-primary-foreground: 35 30% 97%;
+    --sidebar-accent: 35 20% 90%;
+    --sidebar-accent-foreground: 25 40% 12%;
+    --sidebar-border: 30 20% 85%;
+    --sidebar-ring: 18 75% 45%;
+  }
+
+  .dark {
+    --background: 25 35% 8%;
+    --foreground: 35 25% 95%;
+
+    --card: 25 30% 12%;
+    --card-foreground: 35 25% 95%;
+
+    --popover: 25 35% 8%;
+    --popover-foreground: 35 25% 95%;
+
+    --primary: 18 70% 55%;
+    --primary-foreground: 25 35% 8%;
+
+    --secondary: 145 30% 35%;
+    --secondary-foreground: 35 25% 95%;
+
+    --muted: 25 25% 18%;
+    --muted-foreground: 35 15% 65%;
+
+    --accent: 38 80% 60%;
+    --accent-foreground: 25 35% 8%;
+
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 25 20% 20%;
+    --input: 25 20% 20%;
+    --ring: 18 70% 55%;
+
+    --sidebar-background: 25 30% 12%;
+    --sidebar-foreground: 35 25% 95%;
+    --sidebar-primary: 18 70% 55%;
+    --sidebar-primary-foreground: 25 35% 8%;
+    --sidebar-accent: 25 25% 18%;
+    --sidebar-accent-foreground: 35 25% 95%;
+    --sidebar-border: 25 20% 20%;
+    --sidebar-ring: 18 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 shadow-md hover:shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-secondary-foreground hover:bg-secondary/90 transition-all duration-300;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-accent-foreground hover:bg-accent/90 transition-all duration-300;
+  }
+
+  .card-african {
+    @apply bg-card rounded-xl shadow-[var(--shadow-card)] border border-border/50 overflow-hidden transition-all duration-300 hover:shadow-[var(--shadow-elevated)] hover:-translate-y-1;
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .gradient-cta {
+    background: var(--gradient-cta);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background: var(--gradient-hero);
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24 px-4 md:px-8;
+  }
+
+  .container-app {
+    @apply max-w-7xl mx-auto px-4 md:px-8;
+  }
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}

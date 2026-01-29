@@ -1,0 +1,146 @@
+{
+  "nav": {
+    "home": "Hem",
+    "menu": "Handla",
+    "about": "Om Oss",
+    "contact": "Kontakt",
+    "cart": "Kundvagn",
+    "admin": "Admin",
+    "login": "Logga In",
+    "logout": "Logga Ut"
+  },
+  "hero": {
+    "title": "Färska afrikanska livsmedel",
+    "subtitle": "Ingredienser levererade till din dörr",
+    "description": "Handla afrikanska basvaror och färska ingredienser — kryddor, rotfrukter, bladgrönt, torkad fisk och mer — noggrant utvalda och packade för fräschör.",
+    "orderNow": "Beställ Nu",
+    "viewMenu": "Se sortiment"
+  },
+  "products": {
+    "title": "Handla",
+    "subtitle": "Hitta ingredienserna du behöver",
+    "addToCart": "Lägg i Kundvagn",
+    "outOfStock": "Slut i Lager",
+    "spicy": "Stark",
+    "vegetarian": "Vegetarisk",
+    "categories": {
+      "all": "Alla",
+      "main_dishes": "Basvaror & rotfrukter",
+      "sides": "Bladgrönt",
+      "drinks": "Drycker",
+      "snacks": "Snacks",
+      "spices": "Kryddor",
+      "desserts": "Mjöl & pulver"
+    },
+    "search": "Sök produkter..."
+  },
+  "cart": {
+    "title": "Din Kundvagn",
+    "empty": "Din kundvagn är tom",
+    "continueShopping": "Fortsätt Handla",
+    "subtotal": "Delsumma",
+    "delivery": "Leverans",
+    "total": "Totalt",
+    "checkout": "Gå Till Kassan",
+    "quantity": "Antal",
+    "remove": "Ta Bort"
+  },
+  "checkout": {
+    "title": "Kassa",
+    "customerInfo": "Kundinformation",
+    "name": "Fullständigt Namn",
+    "email": "E-post",
+    "phone": "Telefon",
+    "address": "Leveransadress",
+    "deliveryMethod": "Leveranssätt",
+    "pickup": "Hämta",
+    "delivery": "Leverans (+50 SEK)",
+    "posted": "Postleverans (+80 SEK)",
+    "paymentMethod": "Betalningsmetod",
+    "cashOnDelivery": "Kontant vid Leverans",
+    "card": "Kortbetalning",
+    "swish": "Swish",
+    "notes": "Ordernoteringar (valfritt)",
+    "placeOrder": "Lägg Beställning",
+    "orderSuccess": "Beställning Lagd!",
+    "orderConfirmation": "Tack för din beställning. Vi kontaktar dig snart för att bekräfta.",
+    "backToHome": "Tillbaka Till Hem"
+  },
+  "about": {
+    "title": "Om AniAfrik",
+    "subtitle": "Gör afrikanska livsmedel enklare att hitta i Sverige",
+    "story": {
+      "title": "Vår Historia",
+      "content": "AniAfrik skapades för att hjälpa den afrikanska diasporan i Sverige att pålitligt hitta ingredienserna de växte upp med — från basvaror och rotfrukter till bladgrönt, kryddor och torkad fisk."
+    },
+    "mission": {
+      "title": "Vårt Uppdrag",
+      "content": "Vi köper in och lagerför autentiska afrikanska livsmedel via betrodda partners, med fokus på fräschör, tydlighet och jämn tillgänglighet."
+    },
+    "quality": {
+      "title": "Kvalitetslöfte",
+      "content": "Från färska grönsaker till förpackade basvaror fokuserar vi på kvalitetskontroll, varsam hantering och förpackning som håller dina varor i fint skick."
+    },
+    "community": {
+      "title": "Vårt Samhälle",
+      "content": "AniAfrik är byggt för gemenskap — att hjälpa människor laga maten de älskar, dela kultur och hålla sig nära hemmet genom mat."
+    }
+  },
+  "contact": {
+    "title": "Kontakta Oss",
+    "subtitle": "Vi vill gärna höra från dig",
+    "phone": "Telefon",
+    "email": "E-post",
+    "whatsapp": "WhatsApp",
+    "address": "Plats",
+    "hours": "Öppettider",
+    "deliveryAreas": "Leveransområden",
+    "deliveryInfo": "Vi levererar i Stockholm och omgivande områden. Postleverans finns tillgänglig för rikstäckande beställningar.",
+    "getInTouch": "Kontakta Oss"
+  },
+  "newsletter": {
+    "title": "Håll Dig Uppdaterad",
+    "subtitle": "Prenumerera för exklusiva erbjudanden och nyheter",
+    "placeholder": "Ange din e-post",
+    "subscribe": "Prenumerera",
+    "success": "Tack för att du prenumererar!",
+    "error": "Något gick fel. Försök igen."
+  },
+  "footer": {
+    "description": "Autentiska afrikanska matvaror och kök, som bringar hemsmakerna till ditt bord.",
+    "quickLinks": "Snabblänkar",
+    "followUs": "Följ Oss",
+    "rights": "Alla rättigheter förbehållna."
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "products": "Produkter",
+    "orders": "Beställningar",
+    "subscribers": "Nyhetsbrevsprenumeranter",
+    "addProduct": "Lägg Till Produkt",
+    "editProduct": "Redigera Produkt",
+    "deleteProduct": "Ta Bort Produkt",
+    "confirmDelete": "Är du säker på att du vill ta bort denna produkt?",
+    "save": "Spara",
+    "cancel": "Avbryt"
+  },
+  "auth": {
+    "login": "Logga In",
+    "signup": "Registrera",
+    "email": "E-post",
+    "password": "Lösenord",
+    "confirmPassword": "Bekräfta Lösenord",
+    "forgotPassword": "Glömt Lösenord?",
+    "noAccount": "Har du inget konto?",
+    "hasAccount": "Har du redan ett konto?",
+    "loginSuccess": "Välkommen tillbaka!",
+    "signupSuccess": "Konto skapat framgångsrikt!",
+    "error": "Autentisering misslyckades. Försök igen."
+  },
+  "common": {
+    "loading": "Laddar...",
+    "error": "Något gick fel",
+    "success": "Lyckades!",
+    "sek": "SEK"
+  }
+}

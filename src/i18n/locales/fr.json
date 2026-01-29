@@ -1,0 +1,146 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "menu": "Boutique",
+    "about": "À Propos",
+    "contact": "Contact",
+    "cart": "Panier",
+    "admin": "Admin",
+    "login": "Connexion",
+    "logout": "Déconnexion"
+  },
+  "hero": {
+    "title": "Épicerie africaine fraîche",
+    "subtitle": "Des ingrédients livrés chez vous",
+    "description": "Achetez des produits de base africains et des ingrédients frais — épices, tubercules, légumes-feuilles, poisson séché et plus — sélectionnés avec soin et emballés pour la fraîcheur.",
+    "orderNow": "Commander",
+    "viewMenu": "Voir le Menu"
+  },
+  "products": {
+    "title": "Boutique",
+    "subtitle": "Trouvez les ingrédients dont vous avez besoin",
+    "addToCart": "Ajouter au Panier",
+    "outOfStock": "Rupture de Stock",
+    "spicy": "Épicé",
+    "vegetarian": "Végétarien",
+    "categories": {
+      "all": "Tous",
+      "main_dishes": "Produits de base & tubercules",
+      "sides": "Légumes-feuilles",
+      "drinks": "Boissons",
+      "snacks": "Snacks",
+      "spices": "Épices",
+      "desserts": "Farines & poudres"
+    },
+    "search": "Rechercher des produits..."
+  },
+  "cart": {
+    "title": "Votre Panier",
+    "empty": "Votre panier est vide",
+    "continueShopping": "Continuer les Achats",
+    "subtotal": "Sous-total",
+    "delivery": "Livraison",
+    "total": "Total",
+    "checkout": "Passer à la Caisse",
+    "quantity": "Quantité",
+    "remove": "Supprimer"
+  },
+  "checkout": {
+    "title": "Caisse",
+    "customerInfo": "Informations Client",
+    "name": "Nom Complet",
+    "email": "Email",
+    "phone": "Téléphone",
+    "address": "Adresse de Livraison",
+    "deliveryMethod": "Mode de Livraison",
+    "pickup": "Retrait",
+    "delivery": "Livraison (+50 SEK)",
+    "posted": "Livraison Postale (+80 SEK)",
+    "paymentMethod": "Mode de Paiement",
+    "cashOnDelivery": "Paiement à la Livraison",
+    "card": "Carte Bancaire",
+    "swish": "Swish",
+    "notes": "Notes de Commande (optionnel)",
+    "placeOrder": "Passer la Commande",
+    "orderSuccess": "Commande Passée avec Succès!",
+    "orderConfirmation": "Merci pour votre commande. Nous vous contacterons sous peu pour confirmation.",
+    "backToHome": "Retour à l'Accueil"
+  },
+  "about": {
+    "title": "À Propos d'AniAfrik",
+    "subtitle": "Faciliter l'accès aux produits africains en Suède",
+    "story": {
+      "title": "Notre Histoire",
+      "content": "AniAfrik aide la diaspora africaine en Suède à trouver des ingrédients authentiques : tubercules, légumes-feuilles, épices et produits secs."
+    },
+    "mission": {
+      "title": "Notre Mission",
+      "content": "Nous stockons des produits africains via des partenaires fiables, avec un focus sur la fraîcheur et la disponibilité."
+    },
+    "quality": {
+      "title": "Promesse de Qualité",
+      "content": "Du frais aux produits emballés, nous soignons la sélection, la manutention et l'emballage."
+    },
+    "community": {
+      "title": "Notre Communauté",
+      "content": "AniAfrik soutient la communauté : cuisiner, partager la culture et rester connecté au pays par l'alimentation."
+    }
+  },
+  "contact": {
+    "title": "Contactez-Nous",
+    "subtitle": "Nous aimerions avoir de vos nouvelles",
+    "phone": "Téléphone",
+    "email": "Email",
+    "whatsapp": "WhatsApp",
+    "address": "Adresse",
+    "hours": "Horaires",
+    "deliveryAreas": "Zones de Livraison",
+    "deliveryInfo": "Nous livrons dans Stockholm et les environs. Livraison postale disponible pour les commandes nationales.",
+    "getInTouch": "Nous Contacter"
+  },
+  "newsletter": {
+    "title": "Restez Informé",
+    "subtitle": "Abonnez-vous pour des offres exclusives et les nouveautés",
+    "placeholder": "Entrez votre email",
+    "subscribe": "S'abonner",
+    "success": "Merci de votre abonnement!",
+    "error": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "footer": {
+    "description": "Épicerie africaine authentique, pour retrouver le goût de chez vous dans votre cuisine.",
+    "quickLinks": "Liens Rapides",
+    "followUs": "Suivez-Nous",
+    "rights": "Tous droits réservés."
+  },
+  "admin": {
+    "title": "Tableau de Bord Admin",
+    "products": "Produits",
+    "orders": "Commandes",
+    "subscribers": "Abonnés Newsletter",
+    "addProduct": "Ajouter un Produit",
+    "editProduct": "Modifier le Produit",
+    "deleteProduct": "Supprimer le Produit",
+    "confirmDelete": "Êtes-vous sûr de vouloir supprimer ce produit?",
+    "save": "Enregistrer",
+    "cancel": "Annuler"
+  },
+  "auth": {
+    "login": "Connexion",
+    "signup": "Inscription",
+    "email": "Email",
+    "password": "Mot de Passe",
+    "confirmPassword": "Confirmer le Mot de Passe",
+    "forgotPassword": "Mot de Passe Oublié?",
+    "noAccount": "Pas de compte?",
+    "hasAccount": "Déjà un compte?",
+    "loginSuccess": "Bienvenue!",
+    "signupSuccess": "Compte créé avec succès!",
+    "error": "Échec de l'authentification. Veuillez réessayer."
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "success": "Succès!",
+    "sek": "SEK"
+  }
+}
