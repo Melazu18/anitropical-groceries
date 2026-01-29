@@ -1,22 +1,22 @@
-import { useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { useTranslation } from 'react-i18next';
-import { motion, AnimatePresence } from 'framer-motion';
-import { ShoppingCart, Menu, X, Globe, User, LogOut } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import { useCart } from '@/contexts/CartContext';
-import { useAuth } from '@/contexts/AuthContext';
+import { useState } from "react";
+import { Link, useLocation } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { motion, AnimatePresence } from "framer-motion";
+import { ShoppingCart, Menu, X, Globe, User, LogOut } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { useCart } from "@/contexts/CartContext";
+import { useAuth } from "@/contexts/AuthContext";
 import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu';
+} from "@/components/ui/dropdown-menu";
 
 const languages = [
-  { code: 'en', name: 'English', flag: '🇬🇧' },
-  { code: 'sv', name: 'Svenska', flag: '🇸🇪' },
-  { code: 'fr', name: 'Français', flag: '🇫🇷' },
+  { code: "en", name: "English", flag: "🇬🇧" },
+  { code: "sv", name: "Svenska", flag: "🇸🇪" },
+  { code: "fr", name: "Français", flag: "🇫🇷" },
 ];
 
 export const Navbar = () => {
@@ -27,17 +27,18 @@ export const Navbar = () => {
   const location = useLocation();
 
   const navLinks = [
-    { to: '/', label: t('nav.home') },
-    { to: '/menu', label: t('nav.menu') },
-    { to: '/about', label: t('nav.about') },
-    { to: '/contact', label: t('nav.contact') },
+    { to: "/", label: t("nav.home") },
+    { to: "/menu", label: t("nav.menu") },
+    { to: "/about", label: t("nav.about") },
+    { to: "/contact", label: t("nav.contact") },
   ];
 
   const changeLanguage = (lng: string) => {
     i18n.changeLanguage(lng);
   };
 
-  const currentLang = languages.find(l => l.code === i18n.language) || languages[0];
+  const currentLang =
+    languages.find((l) => l.code === i18n.language) || languages[0];
 
   return (
     <nav className="sticky top-0 z-50 bg-background/95 backdrop-blur-md border-b border-border">
@@ -45,21 +46,23 @@ export const Navbar = () => {
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
-            <span className="text-2xl md:text-3xl font-display font-bold text-primary">
-              AniTropical
-            </span>
+            <img
+              src="/aniTropicalLogo.png"
+              alt="AniTropical logo"
+              className="h-10 md:h-12 w-auto object-contain"
+            />
           </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
-            {navLinks.map(link => (
+            {navLinks.map((link) => (
               <Link
                 key={link.to}
                 to={link.to}
                 className={`text-sm font-medium transition-colors hover:text-primary ${
                   location.pathname === link.to
-                    ? 'text-primary'
-                    : 'text-muted-foreground'
+                    ? "text-primary"
+                    : "text-muted-foreground"
                 }`}
               >
                 {link.label}
@@ -69,12 +72,12 @@ export const Navbar = () => {
               <Link
                 to="/admin"
                 className={`text-sm font-medium transition-colors hover:text-primary ${
-                  location.pathname === '/admin'
-                    ? 'text-primary'
-                    : 'text-muted-foreground'
+                  location.pathname === "/admin"
+                    ? "text-primary"
+                    : "text-muted-foreground"
                 }`}
               >
-                {t('nav.admin')}
+                {t("nav.admin")}
               </Link>
             )}
           </div>
@@ -89,11 +92,11 @@ export const Navbar = () => {
                 </Button>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end">
-                {languages.map(lang => (
+                {languages.map((lang) => (
                   <DropdownMenuItem
                     key={lang.code}
                     onClick={() => changeLanguage(lang.code)}
-                    className={i18n.language === lang.code ? 'bg-muted' : ''}
+                    className={i18n.language === lang.code ? "bg-muted" : ""}
                   >
                     <span className="mr-2">{lang.flag}</span>
                     {lang.name}
@@ -113,14 +116,14 @@ export const Navbar = () => {
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem onClick={signOut}>
                     <LogOut className="h-4 w-4 mr-2" />
-                    {t('nav.logout')}
+                    {t("nav.logout")}
                   </DropdownMenuItem>
                 </DropdownMenuContent>
               </DropdownMenu>
             ) : (
               <Link to="/auth">
                 <Button variant="ghost" size="sm" className="hidden sm:flex">
-                  {t('nav.login')}
+                  {t("nav.login")}
                 </Button>
               </Link>
             )}
@@ -151,7 +154,11 @@ export const Navbar = () => {
               className="md:hidden"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
-              {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+              {isMenuOpen ? (
+                <X className="h-5 w-5" />
+              ) : (
+                <Menu className="h-5 w-5" />
+              )}
             </Button>
           </div>
         </div>
@@ -161,20 +168,20 @@ export const Navbar = () => {
           {isMenuOpen && (
             <motion.div
               initial={{ opacity: 0, height: 0 }}
-              animate={{ opacity: 1, height: 'auto' }}
+              animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
               className="md:hidden border-t border-border"
             >
               <div className="py-4 space-y-2">
-                {navLinks.map(link => (
+                {navLinks.map((link) => (
                   <Link
                     key={link.to}
                     to={link.to}
                     onClick={() => setIsMenuOpen(false)}
                     className={`block px-4 py-2 text-sm font-medium rounded-lg transition-colors ${
                       location.pathname === link.to
-                        ? 'bg-primary text-primary-foreground'
-                        : 'hover:bg-muted'
+                        ? "bg-primary text-primary-foreground"
+                        : "hover:bg-muted"
                     }`}
                   >
                     {link.label}
@@ -186,7 +193,7 @@ export const Navbar = () => {
                     onClick={() => setIsMenuOpen(false)}
                     className="block px-4 py-2 text-sm font-medium rounded-lg transition-colors hover:bg-muted"
                   >
-                    {t('nav.admin')}
+                    {t("nav.admin")}
                   </Link>
                 )}
                 {!user && (
@@ -195,15 +202,17 @@ export const Navbar = () => {
                     onClick={() => setIsMenuOpen(false)}
                     className="block px-4 py-2 text-sm font-medium rounded-lg transition-colors hover:bg-muted"
                   >
-                    {t('nav.login')}
+                    {t("nav.login")}
                   </Link>
                 )}
                 {/* Mobile Language Selector */}
                 <div className="px-4 py-2 flex gap-2">
-                  {languages.map(lang => (
+                  {languages.map((lang) => (
                     <Button
                       key={lang.code}
-                      variant={i18n.language === lang.code ? 'default' : 'outline'}
+                      variant={
+                        i18n.language === lang.code ? "default" : "outline"
+                      }
                       size="sm"
                       onClick={() => changeLanguage(lang.code)}
                     >
